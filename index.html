@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bolu Ubi 🐣</title>
+<meta name="claude:search" content="Website ulang tahun bertema kamar gelap fotografi: tarik tali lampu, gosok cetakan, geser rol film, balik foto jemuran, tahan untuk mencuci foto, lalu surat, lilin, dan satu pertanyaan.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Shantell+Sans:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<i id="flash"></i>
+<button id="mute" hidden>suara nyala</button>
+<main>
+
+<section class="page on">
+  <button id="cord" aria-label="Tarik tali lampu"><span></span></button>
+  <h1 id="hello">eh, gelap.</h1>
+  <p id="hellosub">tarik talinya dulu dong.</p>
+  <button class="next" hidden>masuk, bolu ubi</button>
+</section>
+
+<section class="page">
+  <h2>Cetakan pertama agak sensitif</h2>
+  <p>isinya angka. gosok pelan-pelan pake jari.</p>
+  <div class="print scratch"><b>18</b><canvas></canvas></div>
+  <button class="quiet" id="help">susah, bantuin</button>
+  <p class="after" hidden>nenek Talita, wleee. dah makin tua ajee.</p>
+  <button class="next" hidden>gulung filmnya</button>
+</section>
+
+<section class="page">
+  <h2>Rol film kita</h2>
+  <p>geser, terus ketuk tiap bingkai.</p>
+  <div class="film" id="film"></div>
+  <p class="caption" id="caption" aria-live="polite">belum ada yang kepilih.</p>
+  <button class="next" hidden>ke tali jemuran</button>
+</section>
+
+<section class="page">
+  <h2>Masih basah, jangan ditarik</h2>
+  <p>balik minimal tiga.</p>
+  <div class="line" id="hang"></div>
+  <button class="next" hidden>satu foto belum dicuci</button>
+</section>
+
+<section class="page">
+  <h2>Yang ini ga bisa diburu-buru</h2>
+  <p id="devtext">tahan tombolnya. kalo dilepas, berhenti dulu.</p>
+  <div class="print dev" id="dev"><div class="shot"><img src="photo.jpg" alt="Talita"></div></div>
+  <button class="hold" id="develop">tahan buat nyuci</button>
+  <button class="next" hidden>liat belakangnya</button>
+</section>
+
+<section class="page">
+  <div class="flip" id="flip">
+    <button class="front" id="turn">ada tulisan di belakang.<br>ketuk buat balik.</button>
+    <article class="back" hidden><div id="letter"></div><button class="quiet" id="more">terus?</button></article>
+  </div>
+  <button class="next" hidden>matiin lampunya bentar</button>
+</section>
+
+<section class="page">
+  <h2 id="wish">bikin satu permintaan</h2>
+  <div class="candle" aria-hidden="true"><b></b><i></i></div>
+  <button class="hold" id="blow">tahan buat niup</button>
+  <button class="next" hidden>cetakan terakhir</button>
+</section>
+
+<section class="page last">
+  <div class="print final">
+    <p style="--d:1s">ini ga dimulai hari ini.</p>
+    <p style="--d:4s">dulu kamu yang bilang duluan, dan aku minta waktu.</p>
+    <p style="--d:7.5s">makasih udah nunggu sampe gambarnya jelas.</p>
+    <h1 style="--d:11s">Talita, mau jadi pacarku?</h1>
+    <p style="--d:14s">jawabnya jangan di sini. simpen buat di kopken, aku mau denger langsung. 🐣</p>
+    <p style="--d:15.5s" class="sign">Tongzi</p>
+  </div>
+  <button class="quiet" id="again">ulang dari gelap</button>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
